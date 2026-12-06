@@ -2,12 +2,15 @@ name: Train model in dev
 
 on:
   workflow_dispatch:
+<<<<<<< HEAD
   pull_request:
     branches:
       - main
     paths:
       - 'src/train-model-parameters.py'
       - 'src/job.yml'
+=======
+>>>>>>> origin/main
 
 permissions:
   contents: read
